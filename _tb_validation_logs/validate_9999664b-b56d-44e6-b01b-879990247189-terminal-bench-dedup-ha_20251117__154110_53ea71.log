@@ -1,0 +1,31 @@
+RUN CONTEXT
+Base: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_ab5n232c/tb-file-system-dedup-hash-hardlinks-report-hard/Tasks/file-system/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-dedup-hash-hardlinks-report-hard
+Enforce expectations: True
+Fail-fast: False
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                   PACKAGE VALIDATION                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+[ERROR] Tasks/ folder not found under: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_ab5n232c/tb-file-system-dedup-hash-hardlinks-report-hard/Tasks/file-system/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-dedup-hash-hardlinks-report-hard
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                     FINAL SUMMARY                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+PACKAGE: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_ab5n232c/tb-file-system-dedup-hash-hardlinks-report-hard/Tasks/file-system/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-dedup-hash-hardlinks-report-hard
+DOMAIN / SLUG / DIFF: (unknown) / (unknown) / (unknown)
+TASK DIR: (not found)
+ERRORS: 1   WARNINGS: 0   VERDICT MISMATCHES: 0
+STRUCTURE / IO ERRORS (first 10):
+  [ERROR] Tasks/ folder not found under: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_ab5n232c/tb-file-system-dedup-hash-hardlinks-report-hard/Tasks/file-system/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-dedup-hash-hardlinks-report-hard
+OVERALL RESULT: FAILED ❌
+
+================================================================================
+HOW TO FIX:
+================================================================================
+• Review errors above
+
+CORRECT NAMING FOR THIS TASK:
+  ✓ Model logs dir: model-run-logs
+  ✓ SFT dir: sft-task
+  ✓ Oracle dir: golden-solution-log
+================================================================================
+(full log: /Users/aaweg/Desktop/Review Portal/_tb_validation_logs/validate_9999664b-b56d-44e6-b01b-879990247189-terminal-bench-dedup-ha_20251117__154110_53ea71.log)

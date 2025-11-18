@@ -1,0 +1,31 @@
+RUN CONTEXT
+Base: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_4zpyasha/tb-application-development-schema-etl-bucketization-hard/Tasks/application-development/9df6b8ab-2864-47dc-9e22-d4ec98e2551a-terminal-bench-schema-etl-bucketization-hard
+Enforce expectations: True
+Fail-fast: False
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                   PACKAGE VALIDATION                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+[ERROR] Tasks/ folder not found under: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_4zpyasha/tb-application-development-schema-etl-bucketization-hard/Tasks/application-development/9df6b8ab-2864-47dc-9e22-d4ec98e2551a-terminal-bench-schema-etl-bucketization-hard
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                     FINAL SUMMARY                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+PACKAGE: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_4zpyasha/tb-application-development-schema-etl-bucketization-hard/Tasks/application-development/9df6b8ab-2864-47dc-9e22-d4ec98e2551a-terminal-bench-schema-etl-bucketization-hard
+DOMAIN / SLUG / DIFF: (unknown) / (unknown) / (unknown)
+TASK DIR: (not found)
+ERRORS: 1   WARNINGS: 0   VERDICT MISMATCHES: 0
+STRUCTURE / IO ERRORS (first 10):
+  [ERROR] Tasks/ folder not found under: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_4zpyasha/tb-application-development-schema-etl-bucketization-hard/Tasks/application-development/9df6b8ab-2864-47dc-9e22-d4ec98e2551a-terminal-bench-schema-etl-bucketization-hard
+OVERALL RESULT: FAILED ❌
+
+================================================================================
+HOW TO FIX:
+================================================================================
+• Review errors above
+
+CORRECT NAMING FOR THIS TASK:
+  ✓ Model logs dir: model-run-logs
+  ✓ SFT dir: sft-task
+  ✓ Oracle dir: golden-solution-log
+================================================================================
+(full log: /Users/aaweg/Desktop/Review Portal/_tb_validation_logs/validate_9df6b8ab-2864-47dc-9e22-d4ec98e2551a-terminal-bench-schema-e_20251117__155446_f4dd4f.log)

@@ -1,0 +1,60 @@
+RUN CONTEXT
+Base: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_tkoieojd/tb-model-training-multi-model-training-performance-monitoring-hard
+Enforce expectations: True
+Fail-fast: False
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                   PACKAGE VALIDATION                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+[INFO] Detected hard-only variant (claude-sonnet-4-5-20250929 present)
+[WARN]  Ignoring nested results.json at '6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard/6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard.1-of-1.2025-10-31__13-38-15/results.json'; expecting it at model level.
+[WARN]  Ignoring nested results.json at '6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard/6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard.1-of-1.2025-10-31__13-22-54/results.json'; expecting it at model level.
+[ERROR] Missing model directory (accepts: qwen3-coder-480b-a35b-instruct) under /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_tkoieojd/tb-model-training-multi-model-training-performance-monitoring-hard/Tasks/model-training/6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard/model-run-logs
+╭─ golden_solution_log ─────────────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   passed
+│ expected verdict: passed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ claude-sonnet-4-5-20250929 ──────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   failed
+│ expected verdict: failed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ qwen3-coder-480b-a35b-instruct ──────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   missing
+│ expected verdict: failed
+│ check:            FAIL
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                     FINAL SUMMARY                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+PACKAGE: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_tkoieojd/tb-model-training-multi-model-training-performance-monitoring-hard
+DOMAIN / SLUG / DIFF: model-training / multi-model-training-performance-monitoring / hard
+TASK DIR: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_tkoieojd/tb-model-training-multi-model-training-performance-monitoring-hard/Tasks/model-training/6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard
+ERRORS: 1   WARNINGS: 2   VERDICT MISMATCHES: 1
+STRUCTURE / IO ERRORS (first 10):
+  [ERROR] Missing model directory (accepts: qwen3-coder-480b-a35b-instruct) under /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_tkoieojd/tb-model-training-multi-model-training-performance-monitoring-hard/Tasks/model-training/6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard/model-run-logs
+VERDICT MISMATCHES (first 10):
+  hard/qwen3-coder-480b-a35b-instruct: actual=missing expected=failed
+OVERALL RESULT: FAILED ❌
+
+================================================================================
+HOW TO FIX:
+================================================================================
+• Review errors above
+
+CORRECT NAMING FOR THIS TASK:
+  ✓ Task folder: 6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard
+  ✓ Run directory: 6c416644-9b14-41c2-8d37-4e9f2158b429-terminal-bench-multi-model-training-performance-monitoring-hard
+  ✓ SFT notebook: terminal-bench-multi-model-training-performance-monitoring-hard-sft.ipynb
+  ✓ Model logs dir: model-run-logs
+  ✓ SFT dir: sft-task
+  ✓ Oracle dir: golden-solution-log
+  ✓ Agent model dirs:
+    - claude-sonnet-4-5-20250929
+    - qwen3-coder-480b-a35b-instruct
+================================================================================
+(full log: /Users/aaweg/Desktop/Review Portal/_tb_validation_logs/validate_tb-model-training-multi-model-training-performance-monitorin_20251117__171152_e73665.log)

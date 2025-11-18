@@ -1,0 +1,39 @@
+RUN CONTEXT
+Base: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_46__b0db/tb-file-system-silicon-valley-farm-failover-hard
+Enforce expectations: True
+Fail-fast: False
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                   PACKAGE VALIDATION                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+[INFO] Detected hard-only variant (claude-sonnet-4-5-20250929 present)
+[WARN]  Ignoring nested results.json at '9999664b-b56d-44e6-b01b-879990247189-terminal-bench-silicon-valley-farm-failover-hard/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-silicon-valley-farm-failover-hard.1-of-1.2025-11-13__15-53-11/results.json'; expecting it at model level.
+[WARN]  Ignoring nested results.json at '9999664b-b56d-44e6-b01b-879990247189-terminal-bench-silicon-valley-farm-failover-hard/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-silicon-valley-farm-failover-hard.1-of-1.2025-11-13__15-56-47/results.json'; expecting it at model level.
+[WARN]  Ignoring nested results.json at '9999664b-b56d-44e6-b01b-879990247189-terminal-bench-silicon-valley-farm-failover-hard/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-silicon-valley-farm-failover-hard.1-of-1.2025-11-13__16-03-15/results.json'; expecting it at model level.
+╭─ golden_solution_log ─────────────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   passed
+│ expected verdict: passed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ claude-sonnet-4-5-20250929 ──────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   failed
+│ expected verdict: failed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ qwen3-coder-480b-a35b-instruct ──────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   failed
+│ expected verdict: failed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                     FINAL SUMMARY                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+PACKAGE: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_46__b0db/tb-file-system-silicon-valley-farm-failover-hard
+DOMAIN / SLUG / DIFF: file-system / silicon-valley-farm-failover / hard
+TASK DIR: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_46__b0db/tb-file-system-silicon-valley-farm-failover-hard/Tasks/file-system/9999664b-b56d-44e6-b01b-879990247189-terminal-bench-silicon-valley-farm-failover-hard
+ERRORS: 0   WARNINGS: 3   VERDICT MISMATCHES: 0
+OVERALL RESULT: PASSED ✅
+(full log: /Users/aaweg/Desktop/Review Portal/_tb_validation_logs/validate_tb-file-system-silicon-valley-farm-failover-hard_20251118__134720_0acbb4.log)

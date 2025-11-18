@@ -1,0 +1,39 @@
+RUN CONTEXT
+Base: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review__6gcm_72/tb-software-engineering-techdebt-auto-refactor-hard
+Enforce expectations: True
+Fail-fast: False
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                   PACKAGE VALIDATION                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+[INFO] Detected hard-only variant (claude-sonnet-4-5-20250929 present)
+[WARN]  Ignoring nested results.json at 'e60c8c8a-4f16-4b6d-9ec5-42807fb05603-terminal-bench-techdebt-auto-refactor-hard/e60c8c8a-4f16-4b6d-9ec5-42807fb05603-terminal-bench-techdebt-auto-refactor-hard.1-of-1.2025-11-18__08-56-53/results.json'; expecting it at model level.
+[WARN]  Ignoring nested results.json at 'e60c8c8a-4f16-4b6d-9ec5-42807fb05603-terminal-bench-techdebt-auto-refactor-hard/e60c8c8a-4f16-4b6d-9ec5-42807fb05603-terminal-bench-techdebt-auto-refactor-hard.1-of-1.2025-11-18__08-59-01/results.json'; expecting it at model level.
+[WARN]  Ignoring nested results.json at 'e60c8c8a-4f16-4b6d-9ec5-42807fb05603-terminal-bench-techdebt-auto-refactor-hard/e60c8c8a-4f16-4b6d-9ec5-42807fb05603-terminal-bench-techdebt-auto-refactor-hard.1-of-1.2025-11-18__08-59-06/results.json'; expecting it at model level.
+╭─ golden_solution_log ─────────────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   passed
+│ expected verdict: passed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ claude-sonnet-4-5-20250929 ──────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   failed
+│ expected verdict: failed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ qwen3-coder-480b-a35b-instruct ──────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   failed
+│ expected verdict: failed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                     FINAL SUMMARY                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+PACKAGE: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review__6gcm_72/tb-software-engineering-techdebt-auto-refactor-hard
+DOMAIN / SLUG / DIFF: software-engineering / techdebt-auto-refactor / hard
+TASK DIR: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review__6gcm_72/tb-software-engineering-techdebt-auto-refactor-hard/Tasks/software-engineering/e60c8c8a-4f16-4b6d-9ec5-42807fb05603-terminal-bench-techdebt-auto-refactor-hard
+ERRORS: 0   WARNINGS: 3   VERDICT MISMATCHES: 0
+OVERALL RESULT: PASSED ✅
+(full log: /Users/aaweg/Desktop/Review Portal/_tb_validation_logs/validate_tb-software-engineering-techdebt-auto-refactor-hard_20251118__145207_56ef6f.log)

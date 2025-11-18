@@ -1,0 +1,59 @@
+RUN CONTEXT
+Base: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_wrxlfu_5/tb-file-system-filesystem-link-resolution-metadata-validator-medium
+Enforce expectations: True
+Fail-fast: False
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                   PACKAGE VALIDATION                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+[WARN]  Ignoring nested results.json at '08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium/08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium.1-of-1.2025-10-16__20-01-29/results.json'; expecting it at model level.
+[ERROR] Missing model directory (accepts: claude-sonnet-4-5-20250929) under /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_wrxlfu_5/tb-file-system-filesystem-link-resolution-metadata-validator-medium/Tasks/file-system/08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium/model-run-logs
+[WARN]  Ignoring nested results.json at '08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium/08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium.1-of-1.2025-10-16__19-53-12/results.json'; expecting it at model level.
+╭─ golden_solution_log ─────────────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   passed
+│ expected verdict: passed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ claude-sonnet-4-5-20250929 ──────────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   missing
+│ expected verdict: passed
+│ check:            FAIL
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ qwen3-coder-480b-a35b-instruct ──────────────────────────────────────────────────────╮
+│ parser_results: (see errors/warnings)
+│ actual verdict:   failed
+│ expected verdict: failed
+│ check:            OK
+╰────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                     FINAL SUMMARY                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+PACKAGE: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_wrxlfu_5/tb-file-system-filesystem-link-resolution-metadata-validator-medium
+DOMAIN / SLUG / DIFF: file-system / filesystem-link-resolution-metadata-validator / medium
+TASK DIR: /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_wrxlfu_5/tb-file-system-filesystem-link-resolution-metadata-validator-medium/Tasks/file-system/08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium
+ERRORS: 1   WARNINGS: 2   VERDICT MISMATCHES: 1
+STRUCTURE / IO ERRORS (first 10):
+  [ERROR] Missing model directory (accepts: claude-sonnet-4-5-20250929) under /private/var/folders/5m/g1qg63jx7pl18059gtw6dy8w0000gn/T/tb_review_wrxlfu_5/tb-file-system-filesystem-link-resolution-metadata-validator-medium/Tasks/file-system/08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium/model-run-logs
+VERDICT MISMATCHES (first 10):
+  medium/claude-sonnet-4-5-20250929: actual=missing expected=passed
+OVERALL RESULT: FAILED ❌
+
+================================================================================
+HOW TO FIX:
+================================================================================
+• Review errors above
+
+CORRECT NAMING FOR THIS TASK:
+  ✓ Task folder: 08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium
+  ✓ Run directory: 08cef663-cd29-4d2e-ab71-c7d14f6cc82c-terminal-bench-filesystem-link-resolution-metadata-validator-medium
+  ✓ SFT notebook: terminal-bench-filesystem-link-resolution-metadata-validator-medium-sft.ipynb
+  ✓ Model logs dir: model-run-logs
+  ✓ SFT dir: sft-task
+  ✓ Oracle dir: golden-solution-log
+  ✓ Agent model dirs:
+    - claude-sonnet-4-5-20250929
+    - qwen3-coder-480b-a35b-instruct
+================================================================================
+(full log: /Users/aaweg/Desktop/Review Portal/_tb_validation_logs/validate_tb-file-system-filesystem-link-resolution-metadata-validator_20251117__171109_a40c24.log)
